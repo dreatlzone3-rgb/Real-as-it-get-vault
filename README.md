@@ -30,6 +30,7 @@ A zero-point energy device, designed piece by piece: a Casimir cavity that holds
 - `e-device-visual-build/04-blueprint-explainer-board.md` — the full long blueprint explainer board.
 - `e-device-visual-build/05-blueprint-explainer-narration-script.md` — the word-for-word narration script.
 - `e-device-visual-build/06-progress-and-public-posts.md` — build progress and the public posts record.
+- `e-device-visual-build/07-field-log.md` — THE FIELD LOG: the device's own day book — every hold, spend, and refusal recorded in plain language (HELD / SPENT / REFUSED / NOTES), with the adopted P-1 exposure envelope and a sample day receipt.
 
 ## Research findings (2026-11-27)
 
