@@ -31,6 +31,8 @@ A zero-point energy device, designed piece by piece: a Casimir cavity that holds
 - `e-device-visual-build/05-blueprint-explainer-narration-script.md` — the word-for-word narration script.
 - `e-device-visual-build/06-progress-and-public-posts.md` — build progress and the public posts record.
 - `e-device-visual-build/07-field-log.md` — THE FIELD LOG: the device's own day book — every hold, spend, and refusal recorded in plain language (HELD / SPENT / REFUSED / NOTES), with the adopted P-1 exposure envelope and a sample day receipt.
+- `e-device-visual-build/08-landing-escrow.md` — LANDING ESCROW: no lift starts until its landing is paid — the set-down cost is reserved in advance on the HELD / RESERVED TO LAND meter, with no override in the moment, and every refusal logged in the Field Log.
+- `e-device-visual-build/09-shield-steward.md` — THE SHIELD STEWARD: the free shield still needs a keeper — the in-field agent who holds the block's shield rota, respects the 5-gauss line, and logs every expression in the Field Log.
 
 ## Research findings (2026-11-27)
 
