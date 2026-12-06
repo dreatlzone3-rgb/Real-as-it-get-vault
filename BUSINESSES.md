@@ -1,1 +1,159 @@
-IyBSRUFMIEFTIElUIEdFVFMgTExDIOKAlCBCdXNpbmVzc2VzCgpBbGwgc2VydmljZXMgYmVsb3cgYXJlIGxpdmUuIEVhY2ggcGFnZSBleHBsYWlucyB3aGF0IHRoZSBzZXJ2aWNlIGRvZXMsCmhvdyBpdCB3b3JrcywgYW5kIHdoYXQgaXQgY29zdHMuIFBheW1lbnQgaXMgaGFuZGxlZCBzZWN1cmVseSBieSBTdHJpcGUuCgojIyBUYWxrIHRvIEFuZHJlIExpdmUKVGFsayB3aXRoIEFuZHJlLCBsaXZlLiA1IG1pbnV0ZXMgJDEwIMK3IDEwIG1pbnV0ZXMgJDE1LgotIDUgbWludXRlczogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS9lVnE0Z3k1NjlhSFFkcjg2WWk0a28wMAotIDEwIG1pbnV0ZXM6IGh0dHBzOi8vYnV5LnN0cmlwZS5jb20vN3NZNWtDOGlsMDNjNVlHNFFhNGtvMDEKCiMjIEZyb250IERlc2sgQWZ0ZXIgRGFyayDigJQgJDE0OS9tb250aApBbiBBSSByZWNlcHRpb25pc3QgKE1zLiBQZWFybCkgYW5zd2VycyB5b3VyIHNob3AncyBhZnRlci1ob3VycyBjYWxscyBpbiB5b3VyCnNob3AncyBuYW1lLCBib29rcyBqb2JzIG9uIHlvdXIgY2FsZW5kYXIsIGFuZCBzZW5kcyB5b3UgYSB3cml0dGVuIGRpZ2VzdApldmVyeSBtb3JuaW5nLgotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL2Zyb250LWRlc2stYWZ0ZXItZGFyay14ZGI2eGt4bXF4Y2p4cmN4ai81bW1zaFloZnQ2RTRvZ3Y4Mm9OQ0dabVB4bjN0YlBKaVU2UWFkSS1lYVlzCi0gU3Vic2NyaWJlOiBodHRwczovL2J1eS5zdHJpcGUuY29tLzVrUTZvR2J1eGJMVTRVQzgybTRrbzAyCgojIyBMb3QgVGFsayDigJQgJDE5OS9tb250aApBbiBBSSBob3N0IGZvciBjYXIgbG90cyB3aG8gYW5zd2VycyBzaG9wcGVyIHF1ZXN0aW9ucyBhcm91bmQgdGhlIGNsb2NrLgpIZSBuZXZlciBuZWdvdGlhdGVzIHByaWNlIOKAlCB0aGF0IHN0YXlzIHdpdGggeW91ciB0ZWFtLgotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL2xvdC10YWxrLXJiNnhreG1xeGtybXhncC9GOC02ZzNhNWEtN0ZtNFJBcHllX1gycEJkY3o3QS1kMFNNcHY1YjhiMmhFCi0gU3Vic2NyaWJlOiBodHRwczovL2J1eS5zdHJpcGUuY29tL2FGYTh3TzU2OTRqc2RyODFEWTRrbzAzCgojIyBQdWxwaXQgJiBQaXhlbCDigJQgJDk5L21vbnRoCkEgd2VsY29tZSBob3N0IChCcm90aGVyIEphbWVzKSBmb3IgY2h1cmNoIHdlYnNpdGVzIGFuZCBwYWdlcyDigJQgZ3JlZXRzCnZpc2l0b3JzLCBhbnN3ZXJzIHNlcnZpY2UtdGltZSBxdWVzdGlvbnMsIGFuZCBwb2ludHMgcGVvcGxlIHRvIHRoZSByaWdodCBkb29yLgotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL3B1bHBpdC1hbmQtcGl4ZWwtZXhpNnhreG1xeGd4YnhiNjAvclNSamtnWDVNREhJU2N6cUladE5xeWtab29BdVYxOFVUam9qcDlqY1gyTQotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS9jTmlkUjhidXg4eklkcjg2WWk0a28wNQoKIyMgS2V5cyAmIExlYXNlcyDigJQgJDc5L21vbnRoCi0gUGFnZTogaHR0cHM6Ly9tdXNlLmFpL3Mva2V5cy1hbmQtbGVhc2VzLWp4aTZ4a3htcmNweGZ5cC9lU0x4QTRQSWVWTTd1TUItZm9mNk1PSDEtSlpLOFd4OFMxdXZwN0VSdGQ0IChyZWJ1aWx0IERlYyA1IOKAlCBDVEEgbm93IGdvZXMgc3RyYWlnaHQgdG8gY2hlY2tvdXQpCkEgbGVhc2luZyBhc3Npc3RhbnQgKE1zLiBEZW5pc2UpIHdobyBhbnN3ZXJzIHJlbnRhbCBxdWVzdGlvbnMgYW5kIGJvb2tzCnNob3dpbmdzLiBTaGUgbmV2ZXIgYXBwcm92ZXMgb3IgZGVuaWVzIGFuIGFwcGxpY2F0aW9uLgotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL2tleXMtYW5kLWxlYXNlcy1qeGk2eGt4bXJjcHhmeXAvZVNMeEE0UEllVk03dU1CLWZvZjZNT0gxLUpaSzhXeDhTMXV2cDdFUnRkNAotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS83c1k1a0M4aWw5RE0xSXE2WWk0a28wOQoKIyMgVGhlIEd1ZXN0IENoYWlyIOKAlCAkMjUvZXBpc29kZQpBIHBvZGNhc3QgZ3Vlc3Qgd2hvIHNob3dzIHVwIG9uIHRpbWUsIGtub3dzIHRoZSB0b3BpYywgYW5kIG5ldmVyIGNhbmNlbHMuCi0gUGFnZTogaHR0cHM6Ly9tdXNlLmFpL3MvdGhlLWd1ZXN0LWNoYWlyLXhvcDZ4a3htcmR4MHp4Y3MvNi1Ib0xRa1JEX0prRkllejN3LUNVNVpTQ1dGRW05SnJ0eHltdEJzSk9qQQotIEJvb2s6IGh0dHBzOi8vYnV5LnN0cmlwZS5jb20vYUZhNGd5NDI1M2ZvMUlxY2lDNGtvMGgKCiMjIENsaXAgTWlsbCBTdHVkaW8g4oCUICQxOTkvbW9udGgKLSBQYWdlOiBodHRwczovL211c2UuYWkvcy9jbGlwLW1pbGwtc3R1ZGlvLXJ4dDZ4a3hteHB1cW54enhoL0dPX2xHX1RYaTRpWGNMLWVCZXpybjdKY3YyT0M0b0V4aFRZNzBTTzNqX3cKU2hvcnQtZm9ybSBjbGlwcyBjdXQgZnJvbSB5b3VyIGxvbmcgdmlkZW9zLCBvbiBhIG1vbnRobHkgcmh5dGhtLgotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS9jTmlhRVc1Njk4ekkxSXFlcUs0a28wNAoKIyMgQ2FydCBDb21lYmFjayBTdHVkaW8g4oCUICQ5OS9tb250aAotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL2NhcnQtY29tZWJhY2stc3R1ZGlvLWNtNnhreG14cGkxOGF4ay94Qmd5Qzk3eUJMUS1EMXJMN2tkNTRyQzBBYTV6MzRwRVF4OGxwYWZoTERZCkFiYW5kb25lZC1jYXJ0IHJlY292ZXJ5IGZvciBvbmxpbmUgc3RvcmVzLCBpbiB5b3VyIHN0b3JlJ3Mgb3duIHZvaWNlLgotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS9hRmE4d084aWxlWTY0VUMzTTY0a28wNgoKIyMgUmV2aWV3IFJlc2N1ZSBDcmV3IOKAlCAkODkvbW9udGgKLSBQYWdlOiBodHRwczovL211c2UuYWkvcy9yZXZpZXctcmVzY3VlLWNyZXctbHhhNnhreG14cGx4cXh0eGw5L2NKODBVcllqaHJ2eUhGS1ZiZVU3eTlKRjNiYmdwWFVtS0NDRWNLMWFLOVEKUmV2aWV3IG1vbml0b3JpbmcgYW5kIG93bmVyLWFwcHJvdmVkIHJlc3BvbnNlcyBmb3IgbG9jYWwgYnVzaW5lc3Nlcy4KLSBTdWJzY3JpYmU6IGh0dHBzOi8vYnV5LnN0cmlwZS5jb20vNWtRMTRtOW1wOURNNFVDZXFLNGtvMDcKCiMjIFBvcmNobGlnaHQgQ2hlY2stSW4g4oCUICQ4OS9tb250aAotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL3BvcmNobGlnaHQtY2hlY2staW4teG94YTZ4a3hteHB4YnB4eGdjL2N5Y1NCZG85ckd6TEF4UVc5NkVKbGI2U054NXNUY1RtQ2JNMDhHekVxOTAKQSBkYWlseSBmcmllbmRseSBjaGVjay1pbiBjYWxsIGZvciBzZW5pb3JzLCB3aXRoIGEgc3VtbWFyeSB0byBmYW1pbHkuCi0gU3Vic2NyaWJlOiBodHRwczovL2J1eS5zdHJpcGUuY29tL2JKZTVrQ2J1eGcyYWFlV2d5UzRrbzA4CgojIyBJbnZvaWNlIENoYXNlIFBvbGl0ZSDigJQgJDc5L21vbnRoCi0gUGFnZTogaHR0cHM6Ly9tdXNlLmFpL3MvaW52b2ljZS1jaGFzZS1wb2xpdGUteGJsNnhreG14cHh6eGFieGZ4bi9BSTN0ZVBBOE9MVW1NTzlVYno2MHdrbFJuN0MzbDBKUFd5VjdoNmJXaTgwClBvbGl0ZSwgcGVyc2lzdGVudCBmb2xsb3ctdXAgb24gdW5wYWlkIGludm9pY2VzLCBpbiB5b3VyIHZvaWNlLgotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS9mWnViSjAyWTFlWTY1WUdjaUM0a28wYQoKIyMgU2hlbGYgU2lnbmFsIOKAlCAkNzkvbW9udGgKLSBQYWdlOiBodHRwczovL211c2UuYWkvcy9zaGVsZi1zaWduYWwtc2o2eGt4bjhveG5qcnh1L1J3YzF6aDFiank0M0JsYm00QTdvWlk0WDhOQmY4ZnNjU2xnM2l5c3g1MEkKTG93LXN0b2NrIGFsZXJ0cyBmb3Igc21hbGwgc3RvcmVzIGJlZm9yZSB0aGUgc2hlbGYgZ29lcyBlbXB0eS4KLSBTdWJzY3JpYmU6IGh0dHBzOi8vYnV5LnN0cmlwZS5jb20vY05pM2N1NmFkOURNYWVXMkkyNGtvMGIKCiMjIE1lbnUgTWFyZ2luIExhYiDigJQgJDEyOS9tb250aAotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL21lbnUtbWFyZ2luLWxhYi14ZHhxNnhreG44eGR4dW94ZTUvS1FXQ3MtSDluNUdiNy1PSEhmbDV4T2JuUW5JeUxMS1FqSnJCNVE0QzdJSQpNZW51IHByaWNpbmcgYW5hbHlzaXMgZm9yIHJlc3RhdXJhbnRzIOKAlCBmaW5kIHRoZSBtYXJnaW4gaGlkaW5nIGluIHRoZSBtZW51LgotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS8yOEU2b0dlR0o1bndkcjhneVM0a28wYwoKIyMgTm8tU2hvdyBTaGllbGQg4oCUICQ2OS9tb250aAotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL25vLXNob3ctc2hpZWxkLXh0eHE2eGt4bjh0NTNsYi9WWFBfTnZiaXY4ZlRFRGxOQnJiMGlyU2xXRlNHdFVDRERhRGxvYTZSc3dZClJlbWluZGVycyBhbmQgY29uZmlybWF0aW9ucyB0aGF0IGN1dCBhcHBvaW50bWVudCBuby1zaG93cy4KLSBTdWJzY3JpYmU6IGh0dHBzOi8vYnV5LnN0cmlwZS5jb20vYUZhZVZjZ09SYUhRNVlHZG1HNGtvMGQKCiMjIFF1aWV0IEluYm94IOKAlCAkNTkvbW9udGgKLSBQYWdlOiBodHRwczovL211c2UuYWkvcy9xdWlldC1pbmJveC1kajZ4a3huOHl4d3hoaXYvRkdFMkpuQ3Zkc0tTZ21DbThmSDdLUDFyb21yQ3pLVXFRV2VxcFVQdHBTTQpZb3VyIGluYm94IHRyaWFnZWQgYW5kIGRyYWZ0ZWQg4oCUIHlvdSBvbmx5IGFwcHJvdmUgYW5kIHNlbmQuCi0gU3Vic2NyaWJlOiBodHRwczovL2J1eS5zdHJpcGUuY29tLzdzWTI4cWFxdDJiazJNdWZ1TzRrbzBlCgojIyBQZXJtaXQgUGFwZXIgVHJhaWwg4oCUICQ0OS9tb250aAotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL3Blcm1pdC1wYXBlci10cmFpbC1ueGI2eGt4bjh4YzZ2cXhiL3JOeUhkSFBDQXR5bkRqYzllSElKZVpCaEN2b2oxTjVnV1l3N21fYThNcVEKUGVybWl0IHBhcGVyd29yayB0cmFja2luZyBmb3IgY29udHJhY3RvcnMsIGRlYWRsaW5lcyBuZXZlciBtaXNzZWQuCi0gU3Vic2NyaWJlOiBodHRwczovL2J1eS5zdHJpcGUuY29tL2NOaWRSOGdPUmRVMjlhUzB6VTRrbzBmCgojIyBXYXJyYW50eSBXYXRjaCDigJQgJDM5L21vbnRoCi0gUGFnZTogaHR0cHM6Ly9tdXNlLmFpL3Mvd2FycmFudHktd2F0Y2gtaGo2eGt4bjh3ZXhydGgvQ2tXQl8tZFFfdnVUZHRnZjRGTFFfQ1k3MFRuakxaQ0Z2WWgwSXBvSWRybwpXYXJyYW50eSBhbmQgcmVuZXdhbCB0cmFja2luZyBzbyBjb3ZlcmFnZSBuZXZlciBsYXBzZXMgdW5ub3RpY2VkLgotIFN1YnNjcmliZTogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS80Z00yOHFhcXQ4eklhZVdmdU80a28wZwoKIyMgTGlzdGluZyBMZW5zIOKAlCAkNDkvbGlzdGluZwotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL2xpc3RpbmctbGVucy1oeHE2eGt4bjhqeGJ4Y3h3eHQvWmJHb200NGdTMmxkUGxScEZwRjlPSVVwUGlLRjl5QUJ5Mk00aWpUR19xdwpMaXN0aW5nIHBob3RvcyBhbmQgY29weSB0aGF0IG1ha2UgYSBwcm9wZXJ0eSBvciBwcm9kdWN0IHN0YW5kIG91dC4KLSBPcmRlcjogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS80Z00xNG1idXhnMmEyTXUwelU0a28waQoKIyMgVGhlIFN5bGxhYnVzIFNob3Ag4oCUICQxNDkvcGFjawotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL3RoZS1zeWxsYWJ1cy1zaG9wLXBqNnhreG44cXhwYnhveHAvN2lQRE1wVnQ4cFRWMTRJcVdBRGRFMFpQOTJOSmJCMkE1Z2gwcV9JUXdSawpDb3Vyc2Ugc3lsbGFiaSBhbmQgbGVzc29uIHBhY2tzIGJ1aWx0IHRvIG9yZGVyLgotIE9yZGVyOiBodHRwczovL2J1eS5zdHJpcGUuY29tLzAwdzNjdTU2OWJMVTVZR2JleTRrbzBqCgojIyBIb21lZ29pbmcgUHJvZ3JhbSBTdHVkaW8g4oCUICQxNDkvcHJvZ3JhbQotIFBhZ2U6IGh0dHBzOi8vbXVzZS5haS9zL2hvbWVnb2luZy1wcm9ncmFtLXN0dWRpby14cWo2eGt4bjg4eWl1eS9WZjJpd0ZidV9OUGU4TUhyU0JBNGltTlNSMG5DOGxDSnFUcE8zN1pGWlprCk1lbW9yaWFsIHByb2dyYW1zIGRlc2lnbmVkIHdpdGggY2FyZSwgcHJpbnQtcmVhZHkuCi0gT3JkZXI6IGh0dHBzOi8vYnV5LnN0cmlwZS5jb20vN3NZNm9HZktOMDNjY240ZXFLNGtvMGsKCiMjIExlZ2FjeSBUYXBlIFJlc2N1ZSDigJQgJDE5OS9hcmNoaXZlCi0gUGFnZTogaHR0cHM6Ly9tdXNlLmFpL3MvbGVnYWN5LXRhcGUtcmVzY3VlLXJqNnhreG43eHFocGFoL1RiYXZ1LVZ6VXl0SDNkTjhVaEwtX3JJNU5MWkRlRFdhSWVHc3d6dWk3MzgKT2xkIHRhcGVzIGFuZCBwaG90b3MgZGlnaXRpemVkIGFuZCBwcmVzZXJ2ZWQgYXMgYSBmYW1pbHkgYXJjaGl2ZS4KLSBPcmRlcjogaHR0cHM6Ly9idXkuc3RyaXBlLmNvbS9kUm04d09idXgyYmszUXljaUM0a28wbAoKTmV3IGJ1c2luZXNzZXMgYXJlIGFkZGVkIGhlcmUgYXMgdGhleSBnbyBsaXZlLgoKUkVBTCBBUyBJVCBHRVRTIExMQyDCtyAxNzc3IEhhcnZhcmQgQXZlbnVlIDEwMjksIENvbGxlZ2UgUGFyaywgR0EgMzAzMzcK
+# REAL AS IT GETS LLC — Businesses
+
+All services below are live. Each page explains what the service does,
+how it works, and what it costs. Payment is handled securely by Stripe.
+
+## Talk to Andre Live
+Talk with Andre, live. 5 minutes $10 · 10 minutes $15.
+- 5 minutes: https://buy.stripe.com/eVq4gy569aHQdr86Yi4ko00
+- 10 minutes: https://buy.stripe.com/7sY5kC8il03c5YG4Qa4ko01
+
+## Front Desk After Dark — $149/month
+An AI receptionist (Ms. Pearl) answers your shop's after-hours calls in your
+shop's name, books jobs on your calendar, and sends you a written digest
+every morning.
+- Page: https://muse.ai/s/front-desk-after-dark-xdb6xkxmqxcjxrcxj/5mmshYhft6E4ogv82oNCGZmPxn3tbPJiU6QadI-eaYs
+- Subscribe: https://buy.stripe.com/5kQ6oGbuxbLU4UC82m4ko02
+
+## Lot Talk — $199/month
+An AI host for car lots who answers shopper questions around the clock.
+He never negotiates price — that stays with your team.
+- Page: https://muse.ai/s/lot-talk-rb6xkxmqxkrmxgp/F8-6g3a5a-7Fm4RApye_X2pBdcz7A-d0SMpv5b8b2hE
+- Subscribe: https://buy.stripe.com/aFa8wO5694jsdr81DY4ko03
+
+## Pulpit & Pixel — $99/month
+A welcome host (Brother James) for church websites and pages — greets
+visitors, answers service-time questions, and points people to the right door.
+- Page: https://muse.ai/s/pulpit-and-pixel-exi6xkxmqxgxbxb60/rSRjkgX5MDHISczqIZtNqykZooAuV18UTjojp9jcX2M
+- Subscribe: https://buy.stripe.com/cNidR8bux8zIdr86Yi4ko05
+
+## Keys & Leases — $79/month
+- Page: https://muse.ai/s/keys-and-leases-jxi6xkxmrcpxfyp/eSLxA4PIeVM7uMB-fof6MOH1-JZK8Wx8S1uvp7ERtd4 (rebuilt Dec 5 — CTA now goes straight to checkout)
+A leasing assistant (Ms. Denise) who answers rental questions and books
+showings. She never approves or denies an application.
+- Page: https://muse.ai/s/keys-and-leases-jxi6xkxmrcpxfyp/eSLxA4PIeVM7uMB-fof6MOH1-JZK8Wx8S1uvp7ERtd4
+- Subscribe: https://buy.stripe.com/7sY5kC8il9DM1Iq6Yi4ko09
+
+## The Guest Chair — $25/episode
+A podcast guest who shows up on time, knows the topic, and never cancels.
+- Page: https://muse.ai/s/the-guest-chair-xop6xkxmrdx0zxcs/6-HoLQkRD_JkFIez3w-CU5ZSCWFEm9JrtxymtBsJOjA
+- Book: https://buy.stripe.com/aFa4gy4253fo1IqciC4ko0h
+
+## Clip Mill Studio — $199/month
+- Page: https://muse.ai/s/clip-mill-studio-rxt6xkxmxpuqnxzxh/GO_lG_TXi4iXcL-eBezrn7Jcv2OC4oExhTY70SO3j_w
+Short-form clips cut from your long videos, on a monthly rhythm.
+- Subscribe: https://buy.stripe.com/cNiaEW5698zI1IqeqK4ko04
+
+## Cart Comeback Studio — $99/month
+- Page: https://muse.ai/s/cart-comeback-studio-cm6xkxmxpi18axk/xBgyC97yBLQ-D1rL7kd54rC0Aa5z34pEQx8lpafhLDY
+Abandoned-cart recovery for online stores, in your store's own voice.
+- Subscribe: https://buy.stripe.com/aFa8wO8ileY64UC3M64ko06
+
+## Review Rescue Crew — $89/month
+- Page: https://muse.ai/s/review-rescue-crew-lxa6xkxmxplxqxtxl9/cJ80UrYjhrvyHFKVbeU7y9JF3bbgpXUmKCCEcK1aK9Q
+Review monitoring and owner-approved responses for local businesses.
+- Subscribe: https://buy.stripe.com/5kQ14m9mp9DM4UCeqK4ko07
+
+## Porchlight Check-In — $89/month
+- Page: https://muse.ai/s/porchlight-check-in-xoxa6xkxmxpxbpxxgc/cycSBdo9rGzLAxQW96EJlb6SNx5sTcTmCbM08GzEq90
+A daily friendly check-in call for seniors, with a summary to family.
+- Subscribe: https://buy.stripe.com/bJe5kCbuxg2aaeWgyS4ko08
+
+## Invoice Chase Polite — $79/month
+- Page: https://muse.ai/s/invoice-chase-polite-xbl6xkxmxpxzxabxfxn/AI3tePA8OLUmMO9Ubz60wklRn7C3l0JPWyV7h6bWi80
+Polite, persistent follow-up on unpaid invoices, in your voice.
+- Subscribe: https://buy.stripe.com/fZubJ02Y1eY65YGciC4ko0a
+
+## Shelf Signal — $79/month
+- Page: https://muse.ai/s/shelf-signal-sj6xkxn8oxnjrxu/Rwc1zh1bjy43Blbm4A7oZY4X8NBf8fscSlg3iysx50I
+Low-stock alerts for small stores before the shelf goes empty.
+- Subscribe: https://buy.stripe.com/cNi3cu6ad9DMaeW2I24ko0b
+
+## Menu Margin Lab — $129/month
+- Page: https://muse.ai/s/menu-margin-lab-xdxq6xkxn8xdxuoxe5/KQWCs-H9n5Gb7-OHHfl5xObnQnIyLLKQjJrB5Q4C7II
+Menu pricing analysis for restaurants — find the margin hiding in the menu.
+- Subscribe: https://buy.stripe.com/28E6oGeGJ5nwdr8gyS4ko0c
+
+## No-Show Shield — $69/month
+- Page: https://muse.ai/s/no-show-shield-xtxq6xkxn8t53lb/VXP_Nvbiv8fTEDlNBrb0irSlWFSGtUCDDaDloa6RswY
+Reminders and confirmations that cut appointment no-shows.
+- Subscribe: https://buy.stripe.com/aFaeVcgORaHQ5YGdmG4ko0d
+
+## Quiet Inbox — $59/month
+- Page: https://muse.ai/s/quiet-inbox-dj6xkxn8yxwxhiv/FGE2JnCvdsKSgmCm8fH7KP1romrCzKUqQWeqpUPtpSM
+Your inbox triaged and drafted — you only approve and send.
+- Subscribe: https://buy.stripe.com/7sY28qaqt2bk2MufuO4ko0e
+
+## Permit Paper Trail — $49/month
+- Page: https://muse.ai/s/permit-paper-trail-nxb6xkxn8xc6vqxb/rNyHdHPCAtynDjc9eHIJeZBhCvoj1N5gWYw7m_a8MqQ
+Permit paperwork tracking for contractors, deadlines never missed.
+- Subscribe: https://buy.stripe.com/cNidR8gORdU29aS0zU4ko0f
+
+## Warranty Watch — $39/month
+- Page: https://muse.ai/s/warranty-watch-hj6xkxn8wexrth/CkWB_-dQ_vuTdtgf4FLQ_CY70TnjLZCFvYh0IpoIdro
+Warranty and renewal tracking so coverage never lapses unnoticed.
+- Subscribe: https://buy.stripe.com/4gM28qaqt8zIaeWfuO4ko0g
+
+## Listing Lens — $49/listing
+- Page: https://muse.ai/s/listing-lens-hxq6xkxn8jxbxcxwxt/ZbGom44gS2ldPlRpFpF9OIUpPiKF9yABy2M4ijTG_qw
+Listing photos and copy that make a property or product stand out.
+- Order: https://buy.stripe.com/4gM14mbuxg2a2Mu0zU4ko0i
+
+## The Syllabus Shop — $149/pack
+- Page: https://muse.ai/s/the-syllabus-shop-pj6xkxn8qxpbxoxp/7iPDMpVt8pTV14IqWADdE0ZP92NJbB2A5gh0q_IQwRk
+Course syllabi and lesson packs built to order.
+- Order: https://buy.stripe.com/00w3cu569bLU5YGbey4ko0j
+
+## Homegoing Program Studio — $149/program
+- Page: https://muse.ai/s/homegoing-program-studio-xqj6xkxn88yiuy/Vf2iwFbu_NPe8MHrSBA4imNSR0nC8lCJqTpO37ZFZZk
+Memorial programs designed with care, print-ready.
+- Order: https://buy.stripe.com/7sY6oGfKN03ccn4eqK4ko0k
+
+## Legacy Tape Rescue — $199/archive
+- Page: https://muse.ai/s/legacy-tape-rescue-rj6xkxn7xqhpah/Tbavu-VzUytH3dN8UhL-_rI5NLZDeDWaIeGswzui738
+Old tapes and photos digitized and preserved as a family archive.
+- Order: https://buy.stripe.com/dRm8wObux2bk3QyciC4ko0l
+
+New businesses are added here as they go live.
+
+REAL AS IT GETS LLC · 1777 Harvard Avenue 1029, College Park, GA 30337
+
+## Show Notes Factory — $199/month
+Full SEO show notes, timestamped chapters, pull-quotes, and a newsletter draft for every podcast episode.
+- Subscribe: https://buy.stripe.com/4gM28q9mpeY672KeqK4ko0m
+
+## Resume Rebuild Desk — $99 one-time
+An ATS-clean rebuilt resume, tailored cover letter, and LinkedIn refresh sheet — built only from your real history.
+- Buy: https://buy.stripe.com/5kQ28q2Y1aHQdr83M64ko0n
+
+## Contract Plain-English Prep — $79/document
+A plain-English summary and clause-flag sheet for a contract, plus questions for your own attorney. Document prep and education — not legal advice.
+- Buy: https://buy.stripe.com/cNieVcdCFaHQ5YG3M64ko0o
+
+## Validation Report Desk — $149/report
+A sourced 72-hour market, competitor, and pricing validation report for one business idea, with a go / park / kill recommendation.
+- Buy: https://buy.stripe.com/cNi4gygOR17gcn45Ue4ko0p
+
+## Caption & Transcript Pack — $149/pack
+Corrected captions (SRT/VTT), a searchable transcript, and chapter markers for a long video or course module.
+- Buy: https://buy.stripe.com/4gMcN4aqt5nwgDk82m4ko0q
+
+## Site-in-a-Weekend — $499 one-time
+A complete small-business website — home, services, pricing, contact/booking — built, written, and launched in 48 hours.
+- Buy: https://buy.stripe.com/cNicN45699DM3Qy96q4ko0r
+
+## Automate My Shop — $299 one-time
+One custom automation built and installed for a small business — orders to invoices, spreadsheet syncs, file sorting, daily reports.
+- Buy: https://buy.stripe.com/eVqaEW7ehbLUfzgbey4ko0s
+
+## Template Vault — $99 all-access bundle
+Downloadable working templates: spreadsheet systems, document packs, and starter code kits. Singles $19–$49; bundle $99.
+- Buy: https://buy.stripe.com/aFa7sKbuxcPYevc82m4ko0t
+
+## Storefront Checkup — $149 one-time
+A scored audit of an online storefront (Shopify, TikTok Shop, or landing page): top 10 fixes ranked by money impact, top 3 done for you.
+- Buy: https://buy.stripe.com/14AfZg8ildU2bj04Qa4ko0u
+
+## Paperwork Autopilot — $199 one-time
+A done-for-you document system: branded fill-in templates for invoices, quotes, intake forms, service agreements and follow-up letters, plus a tracker sheet.
+- Buy: https://buy.stripe.com/14A6o6aqtdU29aSfuO4ko0v
