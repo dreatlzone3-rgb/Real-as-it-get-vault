@@ -157,3 +157,103 @@ A scored audit of an online storefront (Shopify, TikTok Shop, or landing page): 
 ## Paperwork Autopilot — $199 one-time
 A done-for-you document system: branded fill-in templates for invoices, quotes, intake forms, service agreements and follow-up letters, plus a tracker sheet.
 - Buy: https://buy.stripe.com/14A6o6aqtdU29aSfuO4ko0v
+
+## Data Cleanup Desk — $149 one-time
+A messy spreadsheet or CSV cleaned, deduped, and consistently formatted, delivered back with a plain-English change log.
+- Buy: https://buy.stripe.com/00wfZggOR6rAfzggyS4ko0w
+
+## SOP in a Box — $199 one-time
+Your process turned into a written step-by-step SOP pack — instructions, checklists, and a one-page quick reference your team can follow.
+- Buy: https://buy.stripe.com/eVqfZg5697vE9aS3M64ko0x
+
+## Pitch Deck Polish Desk — $249 one-time
+Your pitch deck polished: story tightened slide by slide, a clean design pass, and a written speaker script. No fundraising guarantees.
+- Buy: https://buy.stripe.com/cNi00i2Y1aHQ1Iq1DY4ko0y
+
+## Newsletter in a Week — $199 one-time
+Four ready-to-send email newsletter issues written for your business — subject lines, body copy, and calls to action — delivered in one week.
+- Buy: https://buy.stripe.com/3cI3cueGJbLUdr8fuO4ko0z
+
+## Podcast Guest Prep Pack — $79 one-time
+A research brief before you record: guest background, talking points, and sharp questions for hosts; show prep notes for guests.
+- Buy: https://buy.stripe.com/8x25kC6ad6rA5YQ96q4ko0A
+
+## Ad Copy Sprint Desk — $149 one-time
+Ten ad variants with headlines and calls to action for one product or service, written and delivered within 48 hours.
+- Buy: https://buy.stripe.com/00w6oG6ad9DM4UCciC4ko0B
+
+## Lead List Builder Desk — $199 one-time
+A researched list of 100 local business leads with public contact details, category, and notes, delivered as a clean spreadsheet.
+- Buy: https://buy.stripe.com/3cI5kCgORcPY1IqciC4ko0C
+
+## Course Outline Forge — $179 one-time
+Your expertise turned into a full course outline: modules, lesson list, and a teaching script outline for the first module.
+- Buy: https://buy.stripe.com/aFaeVcaqt9DM86082m4ko0D
+
+## Reels Script Pack — $99 one-time
+Twelve short-form video scripts for one business: hook, spoken script, on-screen text, and caption for each.
+- Buy: https://buy.stripe.com/dRm00i6ad8zI1IqciC4ko0E
+
+## Pricing Page Fix Desk — $129 one-time
+An audit and full rewrite of one pricing page: offer structure, price presentation, and competitor comparison notes.
+- Buy: https://buy.stripe.com/8x25kC8il6rA9aSdmG4ko0F
+
+## FAQ Bot Setup Desk — $199 one-time
+A website FAQ assistant setup for one small business: Q&A set built from the buyer's own FAQs/docs, delivered as an embed-ready pack with setup instructions.
+- Buy: https://buy.stripe.com/aFaeVc1TXaHQfzgdmG4ko0G
+
+## Webinar Replay Pack — $149 one-time
+One webinar recording turned into a replay pack: timestamped chapters, replay page copy, clip list, and follow-up email drafts.
+- Buy: https://buy.stripe.com/3cIfZg1TXg2a72K3M64ko0H
+
+## Job Post & Screening Kit Desk — $129 one-time
+For one role: a full job description, screening questions, and an interview scorecard, ready to post. Paperwork help only, not legal advice.
+- Buy: https://buy.stripe.com/aFa5kC569cPYcn4eqK4ko0I
+
+## Local SEO Citation Fix Desk — $179 one-time
+Audit and correction sheet for one local business's directory citations (name/address/phone consistency) with a corrected listings pack. No ranking guarantees.
+- Buy: https://buy.stripe.com/8x29ASeGJ17gaeW0zU4ko0J
+
+## Spreadsheet Automation Sprint — $249 one-time
+Formulas, automations and cleanup built into the buyer's existing spreadsheet, delivered working with a short how-to note.
+- Buy: https://buy.stripe.com/00w9AS8ilbLUevcgyS4ko0K
+
+## Accessibility Audit Desk — $179 one-time
+WCAG-based accessibility audit of one small-business website: prioritized fix list, top fixes in plain English. No legal certification.
+- Buy: https://buy.stripe.com/aFa5kCcyB7vE4UCaau4ko0L
+
+## Email Deliverability Fix Desk — $149 one-time
+Deliverability audit and fix sheet for one domain: SPF, DKIM, DMARC checked, corrected records with setup instructions.
+- Buy: https://buy.stripe.com/6oUdR85694js5YGbey4ko0M
+
+## Product Photo Cleanup Pack — $99 one-time
+Cleanup for up to 20 product photos: background cleanup, resize/crop for store and social, file naming, alt-text list.
+- Buy: https://buy.stripe.com/00waEw9mpeY67ZK82m4ko0N
+
+## Terms & Privacy Page Draft Desk — $129 one-time
+Draft terms, privacy, and refund policy pages for one small business from a questionnaire. Drafting help only, not legal advice.
+- Buy: https://buy.stripe.com/9B614m2Y103cfzg5Ue4ko00
+
+## Booking Page Build Desk — $199 one-time
+Booking page setup pack for one service business: service list, booking rules, confirmation and reminder copy.
+- Buy: https://buy.stripe.com/aFa8w0fKNcPY2Mudm64ko0P
+
+## Logo & Brand Mini-Pack Desk — $149 one-time
+Logo concepts, color palette, type picks, and social avatar/banner pack for one small business, delivered as files with a usage sheet.
+- Buy: https://buy.stripe.com/7sY4gy9mp3fodr8aau4ko0Q
+
+## Google Business Profile Fix Desk — $129 one-time
+Audit and fix sheet for one Google Business Profile: categories, services, photos checklist, description rewrite, and review-link setup instructions. No ranking guarantees.
+- Buy: https://buy.stripe.com/28E7sK6ad5nw2Mu5Ue4ko0R
+
+## Podcast Cover & Episode Art Pack — $99 one-time
+Podcast cover art plus 5 episode art templates/squares for one show, delivered as ready-to-post files.
+- Buy: https://buy.stripe.com/9B6cN4g0R17g0Emfu04ko0S
+
+## Employee Handbook Draft Desk — $199 one-time
+Employee handbook draft for one small business from a questionnaire: policies, conduct, time-off, and onboarding sections. Drafting help only, not legal advice.
+- Buy: https://buy.stripe.com/6oUcN4dCFbLUgDkeqK4ko0T
+
+## Sales Page Copy Sprint — $249 one-time
+Full sales page copy for one offer: headline, story, offer stack, FAQ, and call-to-action, delivered in 48 hours.
+- Buy: https://buy.stripe.com/00wdR82Y117gdr81DY4ko0U
