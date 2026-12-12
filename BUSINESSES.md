@@ -116,7 +116,7 @@ Old tapes and photos digitized and preserved as a family archive.
 
 New businesses are added here as they go live.
 
-REAL AS IT GETS LLC · 1777 Harvard Avenue 1029, College Park, GA 30337
+REAL AS IT GETS LLC · College Park, GA
 
 ## Show Notes Factory — $199/month
 Full SEO show notes, timestamped chapters, pull-quotes, and a newsletter draft for every podcast episode.
