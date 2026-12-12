@@ -257,3 +257,23 @@ Employee handbook draft for one small business from a questionnaire: policies, c
 ## Sales Page Copy Sprint — $249 one-time
 Full sales page copy for one offer: headline, story, offer stack, FAQ, and call-to-action, delivered in 48 hours.
 - Buy: https://buy.stripe.com/00wdR82Y117gdr81DY4ko0U
+
+## Inventory Count Sheet Build Desk — $149 one-time
+Custom inventory count spreadsheet system for one small shop, built from their item list: count sheet, reorder points, and low-stock flags, with a one-page how-to.
+- Buy: https://buy.stripe.com/3cI8wO6ad8zI4UCaau4ko0V
+
+## TikTok Shop Listing Fix Desk — $129 one-time
+Audit and rewrite of five TikTok Shop product listings: titles, benefit bullets, and descriptions written for search and conversion.
+- Buy: https://buy.stripe.com/4gM7sK9mp9DM1IqciC4ko0W
+
+## Voice Note to Document Desk — $99 one-time
+Buyer's voice notes turned into polished, structured documents: transcription, organization, and polish, delivered as DOCX + PDF.
+- Buy: https://buy.stripe.com/5kQfZg4253foevc0zU4ko0X
+
+## Rental Listing Rewrite Desk — $119 one-time
+Full rewrite of one rental or vacation listing: headline, description, amenity presentation, and house-rules framing, with a change summary.
+- Buy: https://buy.stripe.com/4gMdR8aqteY6evc3M64ko0Y
+
+## Business Name & Tagline Sprint Desk — $89 one-time
+Twelve name options plus taglines for one business idea, grouped by style, with public domain/social availability spot-check notes.
+- Buy: https://buy.stripe.com/5kQ6oG9mp8zIfzg2I24ko0Z
