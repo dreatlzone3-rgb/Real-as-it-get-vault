@@ -1,43 +1,7 @@
 # REAL AS IT GETS LLC — Businesses
 
-All services below are live. Each page explains what the service does,
+Services below are live unless marked OFF SALE (9 businesses were taken off sale 2026-12-12, Decision Sheet item D7). Each page explains what the service does,
 how it works, and what it costs. Payment is handled securely by Stripe.
-
-## Talk to Andre Live
-Talk with Andre, live. 5 minutes $10 · 10 minutes $15.
-- 5 minutes: https://buy.stripe.com/eVq4gy569aHQdr86Yi4ko00
-- 10 minutes: https://buy.stripe.com/7sY5kC8il03c5YG4Qa4ko01
-
-## Front Desk After Dark — $149/month
-An AI receptionist (Ms. Pearl) answers your shop's after-hours calls in your
-shop's name, books jobs on your calendar, and sends you a written digest
-every morning.
-- Page: https://muse.ai/s/front-desk-after-dark-xdb6xkxmqxcjxrcxj/5mmshYhft6E4ogv82oNCGZmPxn3tbPJiU6QadI-eaYs
-- Subscribe: https://buy.stripe.com/5kQ6oGbuxbLU4UC82m4ko02
-
-## Lot Talk — $199/month
-An AI host for car lots who answers shopper questions around the clock.
-He never negotiates price — that stays with your team.
-- Page: https://muse.ai/s/lot-talk-rb6xkxmqxkrmxgp/F8-6g3a5a-7Fm4RApye_X2pBdcz7A-d0SMpv5b8b2hE
-- Subscribe: https://buy.stripe.com/aFa8wO5694jsdr81DY4ko03
-
-## Pulpit & Pixel — $99/month
-A welcome host (Brother James) for church websites and pages — greets
-visitors, answers service-time questions, and points people to the right door.
-- Page: https://muse.ai/s/pulpit-and-pixel-exi6xkxmqxgxbxb60/rSRjkgX5MDHISczqIZtNqykZooAuV18UTjojp9jcX2M
-- Subscribe: https://buy.stripe.com/cNidR8bux8zIdr86Yi4ko05
-
-## Keys & Leases — $79/month
-- Page: https://muse.ai/s/keys-and-leases-jxi6xkxmrcpxfyp/eSLxA4PIeVM7uMB-fof6MOH1-JZK8Wx8S1uvp7ERtd4 (rebuilt Dec 5 — CTA now goes straight to checkout)
-A leasing assistant (Ms. Denise) who answers rental questions and books
-showings. She never approves or denies an application.
-- Page: https://muse.ai/s/keys-and-leases-jxi6xkxmrcpxfyp/eSLxA4PIeVM7uMB-fof6MOH1-JZK8Wx8S1uvp7ERtd4
-- Subscribe: https://buy.stripe.com/7sY5kC8il9DM1Iq6Yi4ko09
-
-## The Guest Chair — $25/episode
-A podcast guest who shows up on time, knows the topic, and never cancels.
-- Page: https://muse.ai/s/the-guest-chair-xop6xkxmrdx0zxcs/6-HoLQkRD_JkFIez3w-CU5ZSCWFEm9JrtxymtBsJOjA
-- Book: https://buy.stripe.com/aFa4gy4253fo1IqciC4ko0h
 
 ## Clip Mill Studio — $199/month
 - Page: https://muse.ai/s/clip-mill-studio-rxt6xkxmxpuqnxzxh/GO_lG_TXi4iXcL-eBezrn7Jcv2OC4oExhTY70SO3j_w
@@ -53,11 +17,6 @@ Abandoned-cart recovery for online stores, in your store's own voice.
 - Page: https://muse.ai/s/review-rescue-crew-lxa6xkxmxplxqxtxl9/cJ80UrYjhrvyHFKVbeU7y9JF3bbgpXUmKCCEcK1aK9Q
 Review monitoring and owner-approved responses for local businesses.
 - Subscribe: https://buy.stripe.com/5kQ14m9mp9DM4UCeqK4ko07
-
-## Porchlight Check-In — $89/month
-- Page: https://muse.ai/s/porchlight-check-in-xoxa6xkxmxpxbpxxgc/cycSBdo9rGzLAxQW96EJlb6SNx5sTcTmCbM08GzEq90
-A daily friendly check-in call for seniors, with a summary to family.
-- Subscribe: https://buy.stripe.com/bJe5kCbuxg2aaeWgyS4ko08
 
 ## Invoice Chase Polite — $79/month
 - Page: https://muse.ai/s/invoice-chase-polite-xbl6xkxmxpxzxabxfxn/AI3tePA8OLUmMO9Ubz60wklRn7C3l0JPWyV7h6bWi80
@@ -109,15 +68,6 @@ Course syllabi and lesson packs built to order.
 Memorial programs designed with care, print-ready.
 - Order: https://buy.stripe.com/7sY6oGfKN03ccn4eqK4ko0k
 
-## Legacy Tape Rescue — $199/archive
-- Page: https://muse.ai/s/legacy-tape-rescue-rj6xkxn7xqhpah/Tbavu-VzUytH3dN8UhL-_rI5NLZDeDWaIeGswzui738
-Old tapes and photos digitized and preserved as a family archive.
-- Order: https://buy.stripe.com/dRm8wObux2bk3QyciC4ko0l
-
-New businesses are added here as they go live.
-
-REAL AS IT GETS LLC · College Park, GA
-
 ## Show Notes Factory — $199/month
 Full SEO show notes, timestamped chapters, pull-quotes, and a newsletter draft for every podcast episode.
 - Subscribe: https://buy.stripe.com/4gM28q9mpeY672KeqK4ko0m
@@ -145,10 +95,6 @@ A complete small-business website — home, services, pricing, contact/booking �
 ## Automate My Shop — $299 one-time
 One custom automation built and installed for a small business — orders to invoices, spreadsheet syncs, file sorting, daily reports.
 - Buy: https://buy.stripe.com/eVqaEW7ehbLUfzgbey4ko0s
-
-## Template Vault — $99 all-access bundle
-Downloadable working templates: spreadsheet systems, document packs, and starter code kits. Singles $19–$49; bundle $99.
-- Buy: https://buy.stripe.com/aFa7sKbuxcPYevc82m4ko0t
 
 ## Storefront Checkup — $149 one-time
 A scored audit of an online storefront (Shopify, TikTok Shop, or landing page): top 10 fixes ranked by money impact, top 3 done for you.
@@ -277,3 +223,88 @@ Full rewrite of one rental or vacation listing: headline, description, amenity p
 ## Business Name & Tagline Sprint Desk — $89 one-time
 Twelve name options plus taglines for one business idea, grouped by style, with public domain/social availability spot-check notes.
 - Buy: https://buy.stripe.com/5kQ6oG9mp8zIfzg2I24ko0Z
+
+## Church Livestream Recap Pack Desk — $149 one-time
+A church livestream or service recording turned into a recap pack: written service summary, key moment/clip timestamps, a bulletin-ready recap, and social media captions.
+- Buy: https://buy.stripe.com/7sYdR82Y1g2a0Em82m4ko10
+
+## Vendor Price Comparison Desk — $129 one-time
+Vendor or supplier quotes turned into a clean side-by-side comparison sheet: unit prices normalized, fees and minimums surfaced, total-cost ranking, and a plain-English recommendation summary.
+- Buy: https://buy.stripe.com/eVqeVc1TX2bkdr80zU4ko11
+
+## Customer Winback Sequence Desk — $199 one-time
+A three-email winback sequence written for one business — subject lines, body copy, and a clear offer in each email — delivered as drafts the buyer sends themselves.
+- Buy: https://buy.stripe.com/fZu14me6JcPYgDk3M64ko12
+
+## Workplace Safety Checklist Pack Desk — $119 one-time
+Custom workplace safety pack for one small workplace: opening/closing safety checklists, a weekly inspection checklist, and printable reminder signage copy.
+- Buy: https://buy.stripe.com/4gM6o6569g2a860gyS4ko13
+
+## Marketplace Listing Copy Pack Desk — $99 one-time
+Listing copy for five resale items from the seller's photos and facts: search-ready title, clear description, and condition/shipping wording for each item. Copy only.
+- Buy: https://buy.stripe.com/bJeeVc0PTbLU0EmeqK4ko14
+
+## QR Menu Refresh Desk — $99 one-time
+A restaurant or cafe menu refresh: updated digital menu text plus print-ready QR menu sheet copy, built from the buyer's menu changes and photos.
+- Buy: https://buy.stripe.com/9B6bJ00PTaHQdr8ciC4ko15
+
+## Employee Schedule Template Build Desk — $129 one-time
+A custom weekly shift-schedule spreadsheet template built to the buyer's team size, roles, and business hours, with fill-in instructions.
+- Buy: https://buy.stripe.com/14AcN4fKN2bkfzg6Yi4ko16
+
+## Webinar Slide Deck Build Desk — $199 one-time
+A buyer's outline and notes turned into a structured slide deck: slide-by-slide copy, speaker notes, and title and closing slides.
+- Buy: https://buy.stripe.com/cNi5kCfKN2bk2MugyS4ko17
+
+## Customer Review Reply Pack Desk — $89 one-time
+Customized reply templates for positive, negative, and neutral customer reviews for one business, matched to the buyer's tone.
+- Buy: https://buy.stripe.com/14AeVcgOR8zI0EmfuO4ko18
+
+## Small Business Press Release Draft Desk — $149 one-time
+One press release draft built from the buyer's announcement facts, with headline options and a company boilerplate. Draft only; no distribution.
+- Buy: https://buy.stripe.com/9B63cuaqtaHQfzgaau4ko19
+
+## Contractor Bid Proposal Build Desk — $199 one-time
+Contractor's job notes turned into a polished bid proposal: scope sheet, line-item proposal copy, terms summary, and a client-ready proposal document.
+- Buy: https://buy.stripe.com/00w8wO569cPY1Iq0zU4ko1a
+
+## Etsy Listing SEO Rewrite Desk — $119 one-time
+Rewrite of five Etsy listings: SEO titles, tags, and descriptions written to be found and to convert browsers into buyers.
+- Buy: https://buy.stripe.com/6oU7sKFkNaHQ9aSgyS4ko1b
+
+## HOA Meeting Minutes Desk — $99 one-time
+HOA/condo meeting notes or transcript turned into formal minutes, motions, votes, and an action-item list, ready to file and distribute.
+- Buy: https://buy.stripe.com/9B6dR80PTbLU2Mu82m4ko1c
+
+## Food Truck Daily Ops Sheet Desk — $129 one-time
+Custom daily ops pack for one food truck: prep sheet, inventory/par sheet, opening and closing checklists built to their menu and hours.
+- Buy: https://buy.stripe.com/3cI3cu0PTbLU2Mu3M64ko1d
+
+## Nonprofit Donor Thank-You Pack Desk — $89 one-time
+Donor thank-you pack for a small nonprofit: thank-you letter and email templates, a short impact recap template, and follow-up wording for repeat donors.
+- Buy: https://buy.stripe.com/3cI4gy7ehcPY1Iq4Qa4ko1e
+
+## Dec 16, 2026 — Daily Five (digital-work lane)
+- Airbnb Host Message Pack Desk — $119 — https://buy.stripe.com/14A28q0PT5nwdr84Qa4ko1f (prod_Voy1vQBA4Jlk2J)
+- Wedding Vendor Timeline Build Desk — $179 — https://buy.stripe.com/4gM14m0PTbLU0Emaau4ko1g (prod_Voy4u0yTTG37Lm)
+- Salon Rebooking Sequence Desk — $99 — https://buy.stripe.com/dRm14mdCF5nw9aSbey4ko1h (prod_Voy6K1rcPCfU82)
+- Landlord Rent Roll Cleanup Desk — $129 — https://buy.stripe.com/9B66oGeGJ7vE5YG2I24ko1i (prod_Voy8jqHxX0HdoL)
+- Construction Daily Log Cleanup Desk — $139 — https://buy.stripe.com/fZu9ASbux03ccn4gyS4ko1j (prod_VoyB25V4VyHkwX)
+
+## Dec 17, 2026 — Daily Five (digital-work lane)
+- Dental Recall Message Pack Desk — $99 — https://buy.stripe.com/bJeeVc2Y1dU2bj096q4ko1k (prod_VpLHzuJ6m1Hldo)
+- Food Truck Menu Board Copy Desk — $89 — https://buy.stripe.com/aFafZgeGJ5nw72K0zU4ko1l (prod_VpLJcRAw23liNS)
+- Personal Trainer Program Card Pack Desk — $129 — https://buy.stripe.com/4gM9ASaqt03c86O0zU4ko1m (prod_VpLL9iCzThQa5O)
+- Auto Repair Estimate Follow-Up Desk — $119 — https://buy.stripe.com/aFafZggOR4js4UC82m4ko1n (prod_VpLNoyodN0kWiP)
+- Daycare Parent Update Template Pack Desk — $99 — https://buy.stripe.com/fZueVc6ad4jsevc6Yi4ko1o (prod_VpLP2UOp7MRHEK)
+
+## Dec 18, 2026 batch (daily five)
+- Pet Grooming Rebooking Message Pack Desk — $99 — https://buy.stripe.com/aFa7sKcyB5nw2Mu3M64ko1p
+- Real Estate Open House Follow-Up Desk — $129 — https://buy.stripe.com/4gM28q5695nw0Em2I24ko1q
+- Coffee Shop Loyalty Card Copy Desk — $89 — https://buy.stripe.com/bJe00i7ehbLUgDk2I24ko1r
+- Chiropractor New Patient Intake Pack Desk — $149 — https://buy.stripe.com/4gM14m425g2a4UCfuO4ko1s
+- Moving Company Quote Follow-Up Desk — $119 — https://buy.stripe.com/aFa7sK8il6rA4UC0zU4ko1t
+
+New businesses are added here as they go live.
+
+REAL AS IT GETS LLC · College Park, GA
